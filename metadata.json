@@ -1,0 +1,5 @@
+{
+  "name": "Offline Business Tracker",
+  "description": "A comprehensive, offline-first mobile application for small and medium businesses to track projects, dispatch, time sheets, finances, and more, with all data stored locally on the device.",
+  "requestFramePermissions": []
+}
